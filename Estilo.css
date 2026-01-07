@@ -1,0 +1,170 @@
+*{
+    Margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+
+background: rgb(3, 98, 85);
+
+}
+header{
+    
+    text-align: center;
+    width:100%;
+    height: 270px;
+    background-color:rgba(3, 36, 24, 0.923) ; 
+
+}
+
+.contenedor-nombre{
+    padding: 80px 0 0 0;
+    font-size: 150px;
+}
+
+
+.navbar ul{
+list-style-type:none ;
+background-color: rgb(76, 192, 41);
+padding:0 500px;
+margin: 0px;
+overflow: hidden;
+text-align: justify;
+
+}
+
+
+
+.navbar a{
+    color: rgb(1, 53, 46);
+    text-decoration: none;
+    padding: 15px 37px;
+    display:block;
+    font-size: 20px;
+    text-align: center;
+
+}
+
+.navbar a:hover{
+    background-color:rgb(3, 98, 85);
+    
+}
+
+.navbar li{
+    float: left;
+    
+}
+
+.contenedor-logo{
+    display: flex;
+    padding-top: 150px;
+    padding-bottom: 150px;
+    padding-right: 200px;
+    padding-left: 300px;
+}
+
+.contenedor-Acerca{
+    align-self: center;
+    padding: 0 0 0 0px;
+}
+.logo{
+    justify-content: right;  
+    margin-left: 100px;
+    
+}
+
+a{
+    color:white;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size:  4rem cm ;
+    text-decoration: underline;
+}
+
+h1{
+    color:rgb(76, 192, 41);
+    font-size: 3rem;
+
+
+}
+
+
+body{
+    color: rgb(76, 192, 41);
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size : 25px
+}
+
+.portafolio{
+    background-color: rgb(3, 98, 85);
+    padding:30 px;
+}
+
+.titulo-gal{
+    color:  rgb(76, 192, 41);
+    font-size: 40px;
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    text-align: center;
+    margin-bottom: 50px;
+    margin-top: 62px;
+}
+
+.galeria-port{
+    display: flex;
+    justify-content: space-evenly;
+    flex-wrap: wrap;
+    
+}
+
+.imagen-port{
+width: 50%;
+height: 100%;
+margin-bottom: 10px;
+overflow: hidden;
+position: relative;
+cursor: pointer;
+box-shadow: 0 0 20px 0 rgba(0, 0, 0, .5);
+
+
+}
+
+.imagen-port> img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+
+
+.pied-pagina {
+    background-color: rgba(0, 0, 0, 0.745);
+    padding: 15px 0;
+}
+
+
+.footer-links{
+    width: 25%;
+    padding: 0 1200px;
+}
+
+.footer-links ul li a{
+    font-size: 20px;
+    text-decoration: none;
+    color: aliceblue;
+    display: block;
+    margin-bottom: 15px;
+    transition: all .3s ease;
+}
+
+.footer-links ul li a:hover{
+    color: aliceblue;
+    padding-left: 6px;
+
+}
+
+
+
+
+
+
+

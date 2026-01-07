@@ -1,0 +1,250 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: rgb(3, 98, 85);
+    color: rgb(76, 192, 41);
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: 20px;
+    line-height: 1.6;
+}
+
+/* =========================
+   HEADER
+========================= */
+.header {
+    background-color: rgba(3, 36, 24, 0.92);
+    text-align: center;
+    padding-bottom: 40px;
+}
+
+.contenedor-nombre {
+    padding-top: 60px;
+}
+
+.contenedor-nombre h1 {
+    font-size: 5.5rem;
+    margin-bottom: 10px;
+}
+
+.subtitulo {
+    font-size: 1.5rem;
+    color: #c9ffd6;
+}
+
+/* =========================
+   NAVBAR
+========================= */
+.navbar {
+    background-color: rgb(76, 192, 41);
+}
+
+.nav-list {
+    display: flex;
+    justify-content: center;
+    list-style: none;
+}
+
+.nav-list li a {
+    display: block;
+    padding: 15px 30px;
+    color: rgb(1, 53, 46);
+    text-decoration: none;
+    font-size: 18px;
+    transition: background 0.3s;
+}
+
+.nav-list li a:hover {
+    background-color: rgb(3, 98, 85);
+    color: white;
+}
+
+/* =========================
+   SECCIÓN ACERCA DE
+========================= */
+.acerca {
+    padding: 70px 8%;
+}
+
+.contenedor-acerca {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 180px; /* ⬅ más cerca */
+}
+.texto-acerca h2 {
+    font-size: 3.5rem;
+    margin-bottom: 20px;
+}
+
+.texto-acerca p {
+    max-width: 600px;
+    font-size: 1.5rem;
+}
+
+/* Imagen */
+.logo {
+    width: 350px;
+    max-width: 100%;
+}
+
+/* =========================
+   PORTAFOLIO / GALERÍA
+========================= */
+.portafolio {
+    background-color: rgb(3, 98, 85);
+    padding: 20px 10% 30px;
+}
+
+.titulo-gal {
+    font-size: 2.5rem;
+    text-align: center;
+    margin-bottom: 60px;
+}
+
+.galeria-port {
+    display: flex;
+    gap: 30px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.imagen-port {
+    width: 300px;
+    height: 200px;
+    overflow: hidden;
+    cursor: pointer;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.5);
+}
+
+.imagen-port img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* =========================
+   FOOTER
+========================= */
+.pie-pagina {
+    background-color: rgba(0, 0, 0, 0.75);
+    padding: 40px 0;
+    text-align: center;
+}
+
+.redes-sociales {
+    list-style: none;
+    margin-bottom: 20px;
+}
+
+.redes-sociales li {
+    display: inline-block;
+    margin: 0 15px;
+}
+
+.redes-sociales a {
+    color: aliceblue;
+    text-decoration: none;
+    font-size: 20px;
+}
+
+.redes-sociales a:hover {
+    text-decoration: underline;
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+@media (max-width: 768px) {
+    .contenedor-acerca {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .contenedor-nombre h1 {
+        font-size: 2.5rem;
+    }
+
+    .nav-list {
+        flex-direction: column;
+    }
+}
+
+/* =========================
+   GALERÍA DE PORTAFOLIO
+========================= */
+
+.galeria-port {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
+}
+
+.imagen-port {
+    position: relative;
+    width: 100%;
+    max-width: 920px;   /* ⬅ más grande */
+    height: 600px;      /* ⬅ más alto */
+    overflow: hidden;
+    border-radius: 18px;
+    cursor: pointer;
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.55);
+    transition: transform 0.3s ease;
+}
+
+.imagen-port img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.5s ease;
+}
+
+/* Hover imagen */
+.imagen-port:hover img {
+    transform: scale(1.1);
+}
+
+/* Overlay */
+.hover-galeria {
+    position: absolute;
+    inset: 0;
+    background: rgba(3, 36, 24, 0.85);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    opacity: 0;
+    transition: opacity 0.4s ease;
+}
+
+.imagen-port:hover .hover-galeria {
+    opacity: 1;
+}
+
+.hover-galeria h3 {
+    font-size: 1.5rem;
+    margin-bottom: 10px;
+    color: rgb(76, 192, 41);
+}
+
+.hover-galeria p {
+    font-size: 1rem;
+    color: #e6ffe9;
+}
+
+
+/* VIDEO EN GALERÍA */
+.imagen-port video {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+/* Pausa visual (opcional) */
+.imagen-port video {
+    filter: brightness(0.9);}
